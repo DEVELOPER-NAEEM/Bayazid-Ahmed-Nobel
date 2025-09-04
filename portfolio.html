@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services-Bayazid Ahmed Nobel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body style="width: 100%;">
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand nav-name " href="#" style="display: flex;"><img src="image/nobel.jpg" class="img "
+                    alt="">
+                <h1 style="margin-top: 1rem; color: rgb(255, 219, 112); text-shadow: 0px 2px 3px rgb(0, 0, 0);">Bayazid
+                    Ahmed Nobel</h1>
+            </a>
+            <!-- <form class="d-flex ms-3 " role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-success" type="submit">Search</button>
+            </form> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <!-- <div class="close"> <button type="button" class="btn-close btn-close-white"
+                            data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div> -->
+
+                <div class="sitebar overflow-y-scroll">
+                    <div class="offcanvas-header">
+
+                        <a href="###" style="padding-left: 2px;">
+                            <h5 class="op offcanvas-title " id="offcanvasDarkNavbarLabel"><img src="image/nobel.jpg"
+                                    class="pic" alt="">Bayazid Ahmed Nobel</h5>
+                        </a>
+
+                    </div>
+
+                    <div class="font">
+                        <a href="https://x.com/" class="icon"><i class="fa-brands fa-x-twitter "></i></a>
+                        <a href="https://www.facebook.com/" class="icon"><i class="fa-brands fa-facebook "></i></a>
+                        <a href="https://www.instagram.com/accounts/login/?hl=en" class="icon"><i
+                                class="fa-brands fa-instagram "></i></a>
+                        <a href="https://teams.live.com/free" class="icon"><i class="fa-brands fa-skype "></i></a>
+                        <a href="https://www.linkedin.com/login" class="icon"><i class="fa-brands fa-linkedin "></i></a>
+
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link " aria-current="page"
+                                    href="index.html"><i class="fa-solid fa-house-chimney"></i>
+                                    Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html"><i
+                                        class="fa-solid fa-user"></i> About</a>
+                            </li>
+                                         <li class="nav-item">
+                                <a class="nav-link " href="resume.html"  ><i
+                                        class="fa-solid fa-file-lines"></i> Resume</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="portfolio.html"><i class="fa-solid fa-images"></i> Portfolio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="services.html"><i
+                                        class="fa-solid fa-server fa-flip-horizontal"></i>
+                                    Services</a>
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link " href="blog.html" ><i class="fa-solid fa-blog"></i>
+                                    blog
+                                </a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html"><i
+                                        class="fa-regular fa-envelope"></i> Contact</a>
+                            </li>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- center -->
+     
+  <!-- Section Header -->
+  <section class="container-fluid py-16 px-6 max-w-7xl mx-auto" style="margin-top: 5rem;">
+    <h2 class="text-4xl font-bold text-center mb-10" style="text-shadow: 0px 2px 2px rgb(255, 0, 0);">My Portfolio</h2>
+
+    <!-- Filter Buttons -->
+    <div class="flex flex-wrap justify-center gap-4 mb-12">
+      <button onclick="filterSelection('all')"
+        class="filter-btn bg-dark text-warning px-4 py-2 rounded hover:bg-indigo-700" style="text-shadow: 3px 4px 5px rgb(0, 0, 0); font-size: larger; font-weight: bolder; box-shadow: 0px 2px 3px rgb(255, 255, 255);">All</button>
+      <button onclick="filterSelection('branding')"
+        class="filter-btn bg-dark text-warning px-4 py-2 rounded hover:bg-indigo-700" style="text-shadow: 3px 4px 5px rgb(0, 0, 0); font-size: larger; font-weight: bolder; box-shadow: 0px 2px 3px rgb(255, 255, 255);">Branding</button>
+      <button onclick="filterSelection('uiux')"
+        class="filter-btn bg-dark text-warning px-4 py-2 rounded hover:bg-gray-300" style="text-shadow: 3px 4px 5px rgb(0, 0, 0);font-size: larger; font-weight: bolder; box-shadow: 0px 2px 3px rgb(255, 255, 255);">UI/UX Design</button>
+      <button onclick="filterSelection('illustration')"
+        class="filter-btn bg-dark text-warning px-4 py-2 rounded hover:bg-gray-300" style="text-shadow: 3px 4px 5px rgb(0, 0, 0);font-size: larger; font-weight: bolder; box-shadow: 0px 2px 3px rgb(255, 255, 255);">Illustration</button>
+      <button onclick="filterSelection('social')"
+        class="filter-btn bg-dark text-warning px-4 py-2 rounded hover:bg-gray-300" style="text-shadow: 3px 4px 5px rgb(0, 0, 0);font-size: larger; font-weight: bolder; box-shadow: 0px 2px 3px rgb(255, 255, 255);">Social Media</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="container-fluid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+
+      <!-- Sample Card  -->
+
+      <!-- Branding Projects -->
+
+
+       <!-- branding no. 1 -->
+        <!-- Repeat for 1 branding projects -->
+
+      <div class="portfolio-item branding bg-dark rounded-lg hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/57690/pexels-photo-57690.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4 ">
+          <h3 class="text-xl font-semibold">Logo design </h3>
+          <p class="text-sm text-warning">Creating a memorable and recognizable symbol that represents the brand's essence. </p>
+        </div>
+      </div>
+
+      <!-- branding no. 2 -->
+       <!-- Repeat for 2 branding projects -->
+
+      <div class="portfolio-item branding bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/326576/pexels-photo-326576.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Brand identity design</h3>
+          <p class="text-sm text-warning">The overall visual framework for a brand, including logos, color palettes, typography, and style guides. </p>
+        </div>
+      </div>
+
+      <!-- branding no. 3 -->
+      <!-- Repeat for 3 branding projects -->
+
+      <div class="portfolio-item branding bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/10932011/pexels-photo-10932011.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Business card design</h3>
+          <p class="text-sm text-warning">Designing essential business materials like business cards, letterheads, and envelopes. </p>
+        </div>
+      </div>
+
+      <!-- branding no. 4 -->
+<!-- Repeat for 4 branding projects -->
+
+      <div class="portfolio-item branding bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Stationery Design</h3>
+          <p class="text-sm text-warning">Designing essential business materials like business cards, letterheads, and envelopes. </p>
+        </div>
+      </div>
+
+      <!-- branding no. 5 -->
+       <!-- Repeat for 5 branding projects -->
+
+
+      <div class="portfolio-item branding bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/6045366/pexels-photo-6045366.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Typography Selection</h3>
+          <p class="text-sm text-warning">Choosing fonts that reflect the brand's personality and are used consistently across all materials. </p>
+        </div>
+      </div>
+
+      <!-- branding no. 6 -->
+       <!-- Repeat for 6 branding projects -->
+
+
+      <div class="portfolio-item branding bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/3098619/pexels-photo-3098619.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Branded Swag Design</h3>
+          <p class="text-sm text-warning">Designing merchandise like t-shirts and promotional items to promote the brand. 
+</p>
+        </div>
+      </div>
+
+ <!-- Sample Card  -->
+      <!-- UI/UX Projects -->
+      
+<!-- UI/UX no. 1 -->
+      <!-- Repeat for 1 UI/UX projects -->
+
+
+      <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">User Interface (UI) Design</h3>
+          <p class="text-sm text-warning">The process of creating the look and feel of digital interfaces, focusing on visual elements and overall aesthetics. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 2 -->
+      <!-- Repeat for 2 UI/UX projects -->
+
+      <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/5475750/pexels-photo-5475750.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">User Experience (UX) Design</h3>
+          <p class="text-sm text-warning">The process of designing the overall experience a user has with a product, focusing on usability, function, and solving user problems. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 3 -->
+      <!-- Repeat for 3 UI/UX projects -->
+
+         <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Website Design</h3>
+          <p class="text-sm text-warning">Designing the layouts, structure, and visual appearance of websites for optimal user engagement. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 4 -->
+      <!-- Repeat for 4 UI/UX projects -->
+
+           <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/267389/pexels-photo-267389.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Mobile App Design</h3>
+          <p class="text-sm text-warning">Creating user-friendly and visually appealing interfaces for mobile applications. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 5 -->
+      <!-- Repeat for 5 UI/UX projects -->
+
+      <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Print and Marketing Design</h3>
+          <p class="text-sm text-warning">Designing materials such as business cards, flyers, brochures, and social media graphics. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 6 -->
+      <!-- Repeat for 6 UI/UX projects -->
+
+          <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/3170949/pexels-photo-3170949.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Packaging Design</h3>
+          <p class="text-sm text-warning">Creating visual designs for product packaging to enhance brand appeal and user experience. </p>
+        </div>
+      </div>
+
+      <!-- UI/UX no. 7 -->
+      <!-- Repeat for 7 UI/UX projects -->
+
+           <div class="portfolio-item uiux bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/60582/newton-s-cradle-balls-sphere-action-60582.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Motion Graphics</h3>
+          <p class="text-sm text-warning">Creating animations and motion design for videos, logos, and digital interfaces. </p>
+        </div>
+      </div>
+      
+
+
+ <!-- Sample Card  -->
+      <!-- Illustration Projects -->
+
+      <!-- Illustration no. 1 -->
+      <!-- Repeat for 1 illustration projects -->
+
+         <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Design Platforms</h3>
+          <p class="text-sm text-warning">Creating visual elements for websites, user interfaces (UI), and mobile applications. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 2 -->
+      <!-- Repeat for 2 illustration projects -->
+       
+         <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Marketing & Advertising</h3>
+          <p class="text-sm text-warning">Producing eye-catching graphics for ads, social media, and promotional materials. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 3 -->
+      <!-- Repeat for 3 illustration projects -->
+
+     <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/4238493/pexels-photo-4238493.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Digital Art & Content</h3>
+          <p class="text-sm text-warning">Developing infographics, digital artwork, concept art, and illustrations for various platforms. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 4 -->
+      <!-- Repeat for 4 illustration projects -->
+
+         <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/11025649/pexels-photo-11025649.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Video & Animation</h3>
+          <p class="text-sm text-warning">Creating visual elements for motion graphics, e-learning videos, and other animated content. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 5 -->
+      <!-- Repeat for 5 illustration projects -->
+
+       <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/7661590/pexels-photo-7661590.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Branding & Logos</h3>
+          <p class="text-sm text-warning">Designing unique visual marks for businesses and creating cohesive brand identity systems. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 6 -->
+      <!-- Repeat for 6 illustration projects -->
+
+      <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/3747282/pexels-photo-3747282.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Print Design</h3>
+          <p class="text-sm text-warning"> Illustrating book covers, magazine articles, flyers, posters, and brochures. </p>
+        </div>
+      </div>
+
+      <!-- Illustration no. 7 -->
+      <!-- Repeat for 7 illustration projects -->
+
+     <div class="portfolio-item illustration bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg"
+          class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Product & Merchandise</h3>
+          <p class="text-sm text-warning">Designing graphics for t-shirts, packaging, and other merchandise.  </p>
+        </div>
+      </div>
+      
+
+ <!-- Sample Card  -->
+      <!-- Social Media Projects -->
+
+<!-- Social Media no. 1 -->
+      <!-- Repeat for 1 social media projects -->
+
+
+         <div class="portfolio-item social bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/5077064/pexels-photo-5077064.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Thumbnails</h3>
+          <p class="text-sm text-warning">YouTube and other video platforms. </p>
+        </div>
+      </div>
+
+      <!-- Social Media no. 2 -->
+      <!-- Repeat for 2 social media projects -->
+       
+     <div class="portfolio-item social bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/238480/pexels-photo-238480.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Story and Highlight Icons</h3>
+          <p class="text-sm text-warning">Instagram stories</p>
+        </div>
+      </div>
+
+      <!-- Social Media no. 3 -->
+      <!-- Repeat for 3 social media projects -->
+
+        <div class="portfolio-item social bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://images.pexels.com/photos/267371/pexels-photo-267371.jpeg" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Cover Images</h3>
+          <p class="text-sm text-warning">Facebook and LinkedIn profiles. </p>
+        </div>
+      </div>
+
+<!-- Social Media no. 4 -->
+      <!-- Repeat for 4 social media projects -->
+
+      <div class="portfolio-item social bg-dark rounded-lg  hover:shadow-lg transition" style="border: 1px solid rgb(255, 0, 0); box-shadow: 0px 5px 10px gold;">
+        <img src="https://media.istockphoto.com/id/1411453091/photo/error-message-with-browser-interface-website-window-mockup-internet-screen-frame-browser-tab.jpg?b=1&s=612x612&w=0&k=20&c=Io3U_XbJzdi5hQGAQm5mUVWiHM57s4ZdRk5S22SR4t0=" class="w-full h-56 object-cover rounded-t-lg" />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Static Posts</h3>
+          <p class="text-sm text-warning"> Instagram, Facebook, and LinkedIn. </p>
+        </div>
+      </div>
+      
+
+      <!-- Add up to 24 items total -->
+    </div>
+  </section>
+
+  <!-- JavaScript Filter Logic -->
+  <script>
+    function filterSelection(category) {
+      const items = document.querySelectorAll('.portfolio-item');
+      if (category === 'all') {
+        items.forEach(item => item.classList.remove('hidden'));
+      } else {
+        items.forEach(item => {
+          item.classList.add('hidden');
+          if (item.classList.contains(category)) {
+            item.classList.remove('hidden');
+          }
+        });
+      }
+
+      // Update active button style
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-indigo-600', 'text-success');
+        btn.classList.add('bg-gray-200', 'text-warning');
+      });
+      event.target.classList.remove('bg-gray-200', 'text-warning');
+      event.target.classList.add('bg-indigo-600', 'text-success');
+    }
+
+    // Show all by default on load
+    window.onload = () => filterSelection('all');
+  </script>
+
+
+
+
+
+
+
+    
+ <!-- info of footer -->
+    <!-- a stylish footer about services -->
+    <!-- footer of about -->
+   <hr style="color: aliceblue;">
+    <footer class="footer container-fluid"
+        style=" margin-bottom: 0%; padding-bottom: 0% ; background-image: url(image/footer.webp); background-size: cover; background-position: center;   ">
+
+        <div class="container-fluid " style="text-align: center; ">
+            <div class=" last container-fluid" >
+                <p class="last" style="font-size: large; font-weight: 500; text-align: center;">
+                    © Copyright
+                <a class="link" style="color: whitesmoke;">iPortfolio
+                </a>
+                <!-- <p class="last" style="font-size: large; font-weight: 500;"> All Rights Reserved</p> -->
+                <a  class="link" style="color: rgb(255, 214, 109);"> All Rights Reserved</a>
+                </p>
+            </div>
+
+            <div id="last" class="container-fluid">
+                <p style="font-size: larger; font-weight: 700;">Designed by <a href="https://bootstrapmade.com/" class="link">BootstrapMade </a>Distributed by <a
+                        href="https://themewagon.com/" class="link">ThemeWagon</a></p>
+                        <br>
+                        
+            </div>
+          
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

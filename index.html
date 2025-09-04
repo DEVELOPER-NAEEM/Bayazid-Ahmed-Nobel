@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home-Bayazid Ahmed Nobel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+<!-- Animation h1 tag -->
+   <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const words = ["Graphics Designer ", "Logo Designer ", "Photo Editor ", "Illustration & Custom Graphics Designer ", "Portfolio Builder ", "Web & UI/UX Designer ", "Web Developer "];
+      let currentWordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+      const speed = 100;
+      const deleteSpeed = 50;
+      const pauseTime = 1500;
+
+      const typedText = document.getElementById("typed-text");
+
+      function type() {
+        const currentWord = words[currentWordIndex];
+
+        if (isDeleting) {
+          typedText.textContent = currentWord.substring(0, charIndex--);
+        } else {
+          typedText.textContent = currentWord.substring(0, charIndex++);
+        }
+
+        if (!isDeleting && charIndex === currentWord.length) {
+          isDeleting = true;
+          setTimeout(type, pauseTime);
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          currentWordIndex = (currentWordIndex + 1) % words.length;
+          setTimeout(type, 300);
+        } else {
+          setTimeout(type, isDeleting ? deleteSpeed : speed);
+        }
+      }
+
+      type();
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+</head>
+
+<body style="width: 100%; ">
+
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 "></div>
+            <a class="navbar-brand nav-name " href="#" style="display: flex;"><img src="image/nobel.jpg" class="img "
+                    alt="">
+                <h1 style="margin-top: 1rem; color: rgb(255, 219, 112); text-shadow:0px 2px 3px black;">Bayazid Ahmed Nobel</h1>
+            </a>
+            <!-- <form class="d-flex ms-3 " role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-success" type="submit">Search</button>
+            </form> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <!-- <div class="close"> <button type="button" class="btn-close btn-close-white"
+                            data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div> -->
+
+                <div class="sitebar overflow-y-scroll">
+                    <div class="offcanvas-header">
+
+                        <a href="###" style="padding-left: 2px;">
+                            <h5 class="op offcanvas-title " id="offcanvasDarkNavbarLabel"><img src="image/nobel.jpg"
+                                    class="pic" alt="">Bayazid Ahmed Nobel</h5>
+                        </a>
+
+                    </div>
+
+                    <div class="font">
+                        <a href="https://x.com/" class="icon"><i class="fa-brands fa-x-twitter "></i></a>
+                        <a href="https://www.facebook.com/" class="icon"><i class="fa-brands fa-facebook "></i></a>
+                        <a href="https://www.instagram.com/accounts/login/?hl=en" class="icon"><i
+                                class="fa-brands fa-instagram "></i></a>
+                        <a href="https://teams.live.com/free" class="icon"><i class="fa-brands fa-skype "></i></a>
+                        <a href="https://www.linkedin.com/login" class="icon"><i class="fa-brands fa-linkedin "></i></a>
+
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link " aria-current="page"
+                                    href="index.html"><i class="fa-solid fa-house-chimney"></i>
+                                    Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html"><i
+                                        class="fa-solid fa-user"></i> About</a>
+                            </li>
+                                         <li class="nav-item">
+                                <a class="nav-link " href="resume.html"  ><i
+                                        class="fa-solid fa-file-lines"></i> Resume</a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="portfolio.html"><i class="fa-solid fa-images"></i> Portfolio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="services.html"><i
+                                        class="fa-solid fa-server fa-flip-horizontal"></i>
+                                    Services</a>
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link " href="blog.html" ><i class="fa-solid fa-blog"></i>
+                                    blog
+                                </a>
+
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html"><i
+                                        class="fa-regular fa-envelope"></i> Contact</a>
+                            </li>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class=" background" style="border: 1px solid rgb(56, 56, 56) ;">
+        <p class="img-fluid text-4xl font-bold "
+            style="background-image: url(image/background.jpg);max-width: 100%; width: 100%; background-position: top; background-size: cover; text-align: left; padding-top: 250px; padding-left: 80px; font-size: 35px; font-size: x-large;">
+            <a href="" id="name"
+                style="font-size: xx-large; font-weight: bolder; color: rgb(255, 219, 112) ; text-shadow: 2px 2px 2px rgb(255, 255, 255);">Bayazid
+                Ahmed Nobel</a>
+            <br>
+          
+                   I'm a <span id="typed-text" ></span>
+        
+            
+        </p>
+    </div>
+
+    <div class="container-fluid " style="padding: 70px;">
+
+        <h2 class="info"
+            style="font-size: 2.2rem; font-weight: bolder; margin-bottom: 0; color: rgb(255, 255, 255) ; text-shadow: 0px 2px 3px rgb(247, 14, 14);">
+            Information
+        </h2>
+        <hr style="width: 20%; border: 4px solid  blue ; margin-top: 20px; ">
+
+        <p class="about" style="font-size: large;  margin-top: 2rem;">As a passionate and results-oriented Graphics
+            Designer with 5+ years of experience, I specialize in
+            creating Recommanded and every normal,midium & high-quality Designs. I'm proficient in front-end
+            technologies like Creative & Visual Skills and
+            UI/UX Design Skills, as well as back-end technologies like  Technical & Software Skills , Soft Skills , Professional & Business Skills and Portfolio & Presentation Skills. I'm driven by a desire to create
+            innovative and engaging web experiences and am always eager to learn new technologies. You can find my
+            resume and project details on this site, and feel free to reach out via email or connect with me on
+             <br>
+             [ <a
+                href="https://www.linkedin.com/" class="a">LinkedIn</a>/ <a href="https://github.com/"
+                class="a">GitHub</a> ]." </p>
+        <br>
+        <a class="text-indigo-500 inline-flex items-center" href="about.html"
+            style="color: rgb(255, 0, 0); font-weight: bolder; font-size: larger;">Learn More
+            <i class="fa-solid fa-arrow-right fa-beat" style="font-size: large ; font-weight: bolder;"></i>
+        </a>
+    </div>
+
+
+    <!-- hire me for work -->
+<div class="flex justify-center mb-8">
+  <a href="contact.html"
+     class="inline-flex items-center gap-2 px-5 py-2.5 text-sm md:text-base font-semibold rounded-full
+            bg-gradient-to-r from-indigo-500 to-blue-500 text-white shadow-lg shadow-indigo-500/30
+            hover:from-indigo-600 hover:to-blue-600 active:scale-[0.98]
+            focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all">
+    Hire Me
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 md:h-5 md:w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M14 5l7 7-7 7M21 12H3"/>
+    </svg>
+  </a>
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- info of footer -->
+    <!-- a stylish footer about services -->
+    <!-- footer of about -->
+   <hr style="color: aliceblue;">
+    <footer class="footer container-fluid"
+        style=" margin-bottom: 0%; padding-bottom: 0% ; background-image: url(image/footer.webp); background-size: cover; background-position: center;   ">
+
+        <div class="container-fluid " style="text-align: center; ">
+            <div class=" last container-fluid" >
+                <p class="last" style="font-size: large; font-weight: 500; text-align: center;">
+                    © Copyright
+                <a class="link" style="color: whitesmoke;">iPortfolio
+                </a>
+                <!-- <p class="last" style="font-size: large; font-weight: 500;"> All Rights Reserved</p> -->
+                <a  class="link" style="color: rgb(255, 214, 109);"> All Rights Reserved</a>
+                </p>
+            </div>
+
+            <div id="last" class="container-fluid">
+                <p style="font-size: larger; font-weight: 700;">Designed by <a href="https://bootstrapmade.com/" class="link">BootstrapMade </a>Distributed by <a
+                        href="https://themewagon.com/" class="link">ThemeWagon</a></p>
+                        <br>
+                        
+            </div>
+          
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
